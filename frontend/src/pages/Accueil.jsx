@@ -34,7 +34,7 @@ export default function Accueil({ profil }) {
   return (
     <>
 
-      {/* Section accueil */}
+      {/* SECTION ACCUEIL */}
 
       <section className="hero" id="accueil">
 
@@ -54,6 +54,8 @@ export default function Accueil({ profil }) {
             {profil.accroche}
           </p>
 
+          {/* BOUTONS */}
+
           <div className="actions">
 
             <Link
@@ -72,11 +74,19 @@ export default function Accueil({ profil }) {
               GitHub ↗
             </a>
 
+            <a
+              href="/CV.pdf"
+              download="CV_Mohamed_Aziz_NAJAR.pdf"
+              className="button secondary"
+            >
+              Télécharger mon CV ↓
+            </a>
+
           </div>
 
         </div>
 
-        {/* Illustration technologique */}
+        {/* ILLUSTRATION TECHNOLOGIQUE */}
 
         <div className="tech-visual">
 
@@ -113,16 +123,21 @@ export default function Accueil({ profil }) {
             />
 
             <g stroke="#c8a779" strokeWidth="1.4">
+
               <path d="M112 110H75V55H40" />
               <path d="M112 150H37" />
               <path d="M112 190H75V245H40" />
+
               <path d="M228 110H265V55H300" />
               <path d="M228 150H303" />
               <path d="M228 190H265V245H300" />
+
               <path d="M150 92V36H120" />
               <path d="M190 92V36H220" />
+
               <path d="M150 208V264H120" />
               <path d="M190 208V264H220" />
+
             </g>
 
             <rect
@@ -149,48 +164,64 @@ export default function Accueil({ profil }) {
           </svg>
 
           <div className="visual-bottom">
+
             <span>EMBARQUÉ · RÉSEAUX</span>
+
             <span>2026</span>
+
           </div>
 
         </div>
 
       </section>
 
-      {/* Statistiques */}
+      {/* STATISTIQUES */}
 
       <div className="stats">
 
         <div>
+
           <strong>
             {String(experiences.length).padStart(2, "0")}
           </strong>
+
           <span>Expériences professionnelles</span>
+
         </div>
 
         <div>
+
           <strong>
             {String(projets?.length || 0).padStart(2, "0")}
           </strong>
+
           <span>Projets présentés</span>
+
         </div>
 
         <div>
+
           <strong>M2</strong>
+
           <span>Ingénierie informatique</span>
+
         </div>
 
       </div>
 
-      {/* À propos */}
+      {/* À PROPOS */}
 
       <section className="section about" id="about">
 
         <div className="section-heading">
 
-          <p className="eyebrow">02 / PROFIL</p>
+          <p className="eyebrow">
+            02 / PROFIL
+          </p>
 
-          <h2>À propos de moi<span>.</span></h2>
+          <h2>
+            À propos de moi<span>.</span>
+          </h2>
 
         </div>
 
@@ -201,20 +232,26 @@ export default function Accueil({ profil }) {
         <div className="tags">
 
           {(profil.langues || []).map(langue => (
-            <span key={langue}>{langue}</span>
+
+            <span key={langue}>
+              {langue}
+            </span>
+
           ))}
 
         </div>
 
       </section>
 
-      {/* Expériences professionnelles */}
+      {/* EXPERIENCES PROFESSIONNELLES */}
 
       <section className="section" id="experiences">
 
         <div className="section-heading">
 
-          <p className="eyebrow">03 / EXPÉRIENCES</p>
+          <p className="eyebrow">
+            03 / EXPÉRIENCES
+          </p>
 
           <h2>
             Mon parcours professionnel<span>.</span>
@@ -237,7 +274,9 @@ export default function Accueil({ profil }) {
                   {exp.periode}
                 </p>
 
-                <h3>{exp.entreprise}</h3>
+                <h3>
+                  {exp.entreprise}
+                </h3>
 
                 <p className="muted">
                   {exp.lieu}
@@ -247,14 +286,18 @@ export default function Accueil({ profil }) {
 
               <div>
 
-                <h4>{exp.poste}</h4>
+                <h4>
+                  {exp.poste}
+                </h4>
 
                 <ul>
 
                   {(exp.missions || []).map(mission => (
+
                     <li key={mission}>
                       {mission}
                     </li>
+
                   ))}
 
                 </ul>
@@ -262,9 +305,11 @@ export default function Accueil({ profil }) {
                 <div className="tags">
 
                   {(exp.technos || []).map(techno => (
+
                     <span key={techno}>
                       {techno}
                     </span>
+
                   ))}
 
                 </div>
@@ -279,13 +324,15 @@ export default function Accueil({ profil }) {
 
       </section>
 
-      {/* Formations */}
+      {/* FORMATIONS */}
 
       <section className="section" id="formations">
 
         <div className="section-heading">
 
-          <p className="eyebrow">04 / FORMATION</p>
+          <p className="eyebrow">
+            04 / FORMATION
+          </p>
 
           <h2>
             Mon parcours académique<span>.</span>
@@ -304,19 +351,29 @@ export default function Accueil({ profil }) {
 
               <div>
 
-                <p className="date">{f.periode}</p>
+                <p className="date">
+                  {f.periode}
+                </p>
 
-                <p className="muted">{f.lieu}</p>
+                <p className="muted">
+                  {f.lieu}
+                </p>
 
               </div>
 
               <div>
 
-                <h3>{f.diplome}</h3>
+                <h3>
+                  {f.diplome}
+                </h3>
 
-                <p>{f.specialite}</p>
+                <p>
+                  {f.specialite}
+                </p>
 
-                <p className="muted">{f.ecole}</p>
+                <p className="muted">
+                  {f.ecole}
+                </p>
 
               </div>
 
@@ -325,6 +382,8 @@ export default function Accueil({ profil }) {
           ))}
 
         </div>
+
+        {/* FORMATIONS COMPLEMENTAIRES */}
 
         <h3 className="subheading">
           Formations complémentaires
@@ -339,9 +398,13 @@ export default function Accueil({ profil }) {
               key={c.titre}
             >
 
-              <p className="date">{c.periode}</p>
+              <p className="date">
+                {c.periode}
+              </p>
 
-              <h3>{c.titre}</h3>
+              <h3>
+                {c.titre}
+              </h3>
 
               <p className="muted">
                 {c.organisme}
@@ -355,13 +418,15 @@ export default function Accueil({ profil }) {
 
       </section>
 
-      {/* Contact */}
+      {/* CONTACT */}
 
       <section className="section" id="contact">
 
         <div className="contact panel">
 
-          <p className="eyebrow">05 / CONTACT</p>
+          <p className="eyebrow">
+            05 / CONTACT
+          </p>
 
           <h2>
             Échangeons sur vos projets<span>.</span>
